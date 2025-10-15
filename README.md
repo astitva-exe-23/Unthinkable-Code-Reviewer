@@ -28,7 +28,7 @@ By Astitva Singh (22BCE3624)
 
 ---
 ## 🗂️ Project Structure
-
+`
 code-reviewer/
 ├── backend/
 │ ├── src/
@@ -62,7 +62,7 @@ code-reviewer/
 │ └── package.json
 │
 └── README.md
-
+`
 ---
 ## Architecture
 ```mermaid
